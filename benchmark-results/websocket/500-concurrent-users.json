@@ -1,0 +1,1445 @@
+{
+  "test": {
+    "stage": "stage6_500",
+    "concurrency": 500,
+    "ramp_up_sec": 25.0,
+    "duration_sec": 30,
+    "msg_interval_sec": 1.0,
+    "elapsed_steady_sec": 31.71,
+    "stats": {
+      "connections_attempted": 500,
+      "connections_succeeded": 500,
+      "connections_failed": 0,
+      "unexpected_disconnects": 0,
+      "messages_sent": 11450,
+      "send_errors": 0,
+      "echoes_received": 11450,
+      "deliveries_received": 11450,
+      "duplicate_deliveries": 0
+    },
+    "missing_deliveries": 0,
+    "delivery_rate_pct": 100.0,
+    "persistence_sample_checked": 229,
+    "persistence_sample_matched": 229,
+    "persistence_rate_pct": 100.0,
+    "messages_sent_per_sec": 361.03,
+    "messages_delivered_per_sec": 361.03,
+    "error_rate_pct": 0.0,
+    "echo_latency_ms": {
+      "count": 11450,
+      "min": 2.27,
+      "p50": 28.6,
+      "p95": 250.81,
+      "p99": 415.2,
+      "max": 449.01,
+      "mean": 70.77
+    },
+    "delivery_latency_ms": {
+      "count": 11450,
+      "min": 2.24,
+      "p50": 28.5,
+      "p95": 250.74,
+      "p99": 415.1,
+      "max": 448.95,
+      "mean": 70.65
+    },
+    "mid_snapshot": {
+      "label": "stage6_500_during",
+      "timestamp": "2026-12-02T12:07:29+0530",
+      "docker": [
+        {
+          "BlockIO": "0B / 2.32MB",
+          "CPUPerc": "0.09%",
+          "Container": "bce83117bb4679ee86bbebe99e746d3a3b10dd9578a8c5089c7268bebbbd3677",
+          "ID": "bce83117bb46",
+          "MemPerc": "0.78%",
+          "MemUsage": "60.36MiB / 7.602GiB",
+          "Name": "chat_file_service",
+          "NetIO": "4.04MB / 4.65MB",
+          "PIDs": "7",
+          "status": "Up 20 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "0B / 340kB",
+          "CPUPerc": "1.81%",
+          "Container": "01bb929e8a79c301c1812e41de799bfbeba37b72865ec3c86345b27f7eb1652e",
+          "ID": "01bb929e8a79",
+          "MemPerc": "1.57%",
+          "MemUsage": "122MiB / 7.602GiB",
+          "Name": "chat_api_gateway",
+          "NetIO": "20.9MB / 23.2MB",
+          "PIDs": "6",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "0B / 340kB",
+          "CPUPerc": "0.12%",
+          "Container": "c26ed2a9124ef49a02519a816edf92ca218c21d0c31dbd98d9bbaf19a3f62ea9",
+          "ID": "c26ed2a9124e",
+          "MemPerc": "1.00%",
+          "MemUsage": "78.15MiB / 7.602GiB",
+          "Name": "chat_auth_service",
+          "NetIO": "213kB / 2.52MB",
+          "PIDs": "6",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "0B / 344kB",
+          "CPUPerc": "1.35%",
+          "Container": "9209b0ef66b6ecbef870cbefa93f39bb0ac5c976aea39907def013d9e665917e",
+          "ID": "9209b0ef66b6",
+          "MemPerc": "1.50%",
+          "MemUsage": "116.8MiB / 7.602GiB",
+          "Name": "chat_chat_service",
+          "NetIO": "9.13MB / 15.5MB",
+          "PIDs": "89",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "0B / 360kB",
+          "CPUPerc": "0.17%",
+          "Container": "f073d7b2573fd7d8137254e79e8c542a5ff2dfa69ca87b601ebffd396774b772",
+          "ID": "f073d7b2573f",
+          "MemPerc": "0.43%",
+          "MemUsage": "33.3MiB / 7.602GiB",
+          "Name": "chat_notification_service",
+          "NetIO": "1.29MB / 1.31MB",
+          "PIDs": "2",
+          "status": "Up 44 minutes",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "373kB / 344MB",
+          "CPUPerc": "1.23%",
+          "Container": "df24f77d80f58bff40124666180ba0d1ee4e361ac40657e3de02fb6aeb8e802f",
+          "ID": "df24f77d80f5",
+          "MemPerc": "3.65%",
+          "MemUsage": "284.5MiB / 7.602GiB",
+          "Name": "chat_grafana",
+          "NetIO": "101MB / 3.38MB",
+          "PIDs": "188",
+          "status": "Up 44 minutes",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "1.01MB / 15MB",
+          "CPUPerc": "0.73%",
+          "Container": "a486269a45b0d9cc721e48c111af7f675c2fe0dbaefa6de8ee7b1f1c67ac5658",
+          "ID": "a486269a45b0",
+          "MemPerc": "5.38%",
+          "MemUsage": "418.9MiB / 7.602GiB",
+          "Name": "chat_kafka",
+          "NetIO": "1.42MB / 1.41MB",
+          "PIDs": "89",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "2.9MB / 1.32MB",
+          "CPUPerc": "0.33%",
+          "Container": "270c07383e6e16c4851a48316e867807800eb198a59608ac59e1204db23e9882",
+          "ID": "270c07383e6e",
+          "MemPerc": "0.61%",
+          "MemUsage": "47.25MiB / 7.602GiB",
+          "Name": "chat_prometheus",
+          "NetIO": "8.49MB / 639kB",
+          "PIDs": "19",
+          "status": "Up 44 minutes",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "1.07MB / 1.11MB",
+          "CPUPerc": "2.42%",
+          "Container": "e58032f8baabc9f0baf1d9d523230775b2ab857e290019006a3d0b2dbc24ea81",
+          "ID": "e58032f8baab",
+          "MemPerc": "0.33%",
+          "MemUsage": "25.89MiB / 7.602GiB",
+          "Name": "chat_postgres",
+          "NetIO": "24.9kB / 18kB",
+          "PIDs": "8",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "1.29MB / 8.19kB",
+          "CPUPerc": "0.31%",
+          "Container": "9495f410d3888b7450fa953fab1955dccbf025a59d464bea873d1e8fafab078b",
+          "ID": "9495f410d388",
+          "MemPerc": "0.07%",
+          "MemUsage": "5.734MiB / 7.602GiB",
+          "Name": "chat_redis",
+          "NetIO": "377kB / 218kB",
+          "PIDs": "6",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "446kB / 1.88MB",
+          "CPUPerc": "0.13%",
+          "Container": "55090cea6d8c1f280620bbb87a9d4549221f227b610dda2d629ce669ba2b40d7",
+          "ID": "55090cea6d8c",
+          "MemPerc": "1.39%",
+          "MemUsage": "108.4MiB / 7.602GiB",
+          "Name": "chat_zookeeper",
+          "NetIO": "135kB / 103kB",
+          "PIDs": "82",
+          "status": "Up 44 minutes",
+          "restart_count": 0
+        },
+        {
+          "BlockIO": "6.09MB / 22.9MB",
+          "CPUPerc": "0.33%",
+          "Container": "9509e1bd6765ab3b1e20e49de41bed59d0df82e843a8a25e79adbfd15b15b707",
+          "ID": "9509e1bd6765",
+          "MemPerc": "2.36%",
+          "MemUsage": "183.8MiB / 7.602GiB",
+          "Name": "chat_mongo",
+          "NetIO": "7.21MB / 3.42MB",
+          "PIDs": "51",
+          "status": "Up 44 minutes (healthy)",
+          "restart_count": 0
+        }
+      ],
+      "redis": {
+        "used_memory_human": "1.47M",
+        "used_memory_bytes": 1541696,
+        "used_memory_peak_human": "3.73M",
+        "connected_clients": 101,
+        "total_commands_processed": 2280,
+        "instantaneous_ops_per_sec": 1,
+        "keyspace_hits": 1620,
+        "keyspace_misses": 0,
+        "db0": "keys=505,expires=0,avg_ttl=0,subexpiry=0",
+        "dbsize": "505",
+        "presence_key_count": 505,
+        "presence_online_count": 502,
+        "otp_key_count": 0
+      },
+      "kafka": {
+        "consumer_group": [
+          {
+            "group": "notification_group",
+            "topic": "otp_requested",
+            "partition": "0",
+            "current_offset": "2",
+            "log_end_offset": "2",
+            "lag": "0"
+          }
+        ],
+        "topics_describe": "Topic: otp_requested\tTopicId: K9pz6BjNR0q0T9kSCh10IA\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: otp_requested\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\nTopic: __consumer_offsets\tTopicId: CZH2-SnqSe2-pYX7uX4YyA\tPartitionCount: 50\tReplicationFactor: 1\tConfigs: compression.type=producer,cleanup.policy=compact,segment.bytes=104857600\n\tTopic: __consumer_offsets\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 1\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 2\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 3\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 4\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 5\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 6\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 7\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 8\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 9\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 10\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 11\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 12\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 13\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 14\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 15\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 16\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 17\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 18\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 19\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 20\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 21\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 22\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 23\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 24\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 25\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 26\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 27\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 28\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 29\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 30\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 31\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 32\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 33\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 34\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 35\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 36\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 37\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 38\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 39\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 40\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 41\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 42\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 43\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 44\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 45\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 46\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 47\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 48\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 49\tLeader: 1\tReplicas: 1\tIsr: 1\nTopic: message_sent\tTopicId: NnmkyfS7TdGOiUSGZg6-Vw\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: message_sent\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1"
+      },
+      "postgres": {
+        "connections_by_state": {
+          "active": 1,
+          "idle": 2
+        },
+        "total_users": 506
+      },
+      "mongo": {
+        "connections": {
+          "current": 26,
+          "available": 838834,
+          "totalCreated": 1384,
+          "active": 2,
+          "threaded": 26,
+          "exhaustIsMaster": 0,
+          "exhaustHello": 1,
+          "awaitingTopologyChanges": 1
+        },
+        "opcounters": {
+          "insert": {
+            "high": 0,
+            "low": 18374,
+            "unsigned": false
+          },
+          "query": {
+            "high": 0,
+            "low": 67,
+            "unsigned": false
+          },
+          "update": {
+            "high": 0,
+            "low": 498,
+            "unsigned": false
+          },
+          "delete": {
+            "high": 0,
+            "low": 0,
+            "unsigned": false
+          },
+          "getmore": {
+            "high": 0,
+            "low": 29,
+            "unsigned": false
+          },
+          "command": {
+            "high": 0,
+            "low": 3619,
+            "unsigned": false
+          }
+        },
+        "mem": {
+          "bits": 64,
+          "resident": 144,
+          "virtual": 2581,
+          "supported": true
+        },
+        "messages_count": 18375
+      },
+      "prometheus": {
+        "up": [
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "file_service:8003",
+              "job": "file_service"
+            },
+            "value": [
+              1796193457.089,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "chat_service:8002",
+              "job": "chat_service"
+            },
+            "value": [
+              1796193457.089,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "auth_service:8001",
+              "job": "auth_service"
+            },
+            "value": [
+              1796193457.089,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "api_gateway:8000",
+              "job": "api_gateway"
+            },
+            "value": [
+              1796193457.089,
+              "1"
+            ]
+          }
+        ],
+        "rss_bytes": [
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "file_service:8003",
+              "job": "file_service"
+            },
+            "value": [
+              1796193457.092,
+              "85499904"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "chat_service:8002",
+              "job": "chat_service"
+            },
+            "value": [
+              1796193457.092,
+              "137310208"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "auth_service:8001",
+              "job": "auth_service"
+            },
+            "value": [
+              1796193457.092,
+              "106586112"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "api_gateway:8000",
+              "job": "api_gateway"
+            },
+            "value": [
+              1796193457.092,
+              "138493952"
+            ]
+          }
+        ],
+        "cpu_rate_1m": [
+          {
+            "metric": {
+              "instance": "file_service:8003",
+              "job": "file_service"
+            },
+            "value": [
+              1796193457.094,
+              "0.0008889876652961447"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "chat_service:8002",
+              "job": "chat_service"
+            },
+            "value": [
+              1796193457.094,
+              "0.15401369010578717"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "auth_service:8001",
+              "job": "auth_service"
+            },
+            "value": [
+              1796193457.094,
+              "0.0013334518623877394"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "api_gateway:8000",
+              "job": "api_gateway"
+            },
+            "value": [
+              1796193457.094,
+              "0.08200911212356932"
+            ]
+          }
+        ],
+        "http_requests_total": [
+          {
+            "metric": {
+              "job": "file_service",
+              "status": "2xx"
+            },
+            "value": [
+              1796193457.096,
+              "211"
+            ]
+          },
+          {
+            "metric": {
+              "job": "chat_service",
+              "status": "2xx"
+            },
+            "value": [
+              1796193457.096,
+              "621"
+            ]
+          },
+          {
+            "metric": {
+              "job": "auth_service",
+              "status": "2xx"
+            },
+            "value": [
+              1796193457.096,
+              "463"
+            ]
+          },
+          {
+            "metric": {
+              "job": "api_gateway",
+              "status": "2xx"
+            },
+            "value": [
+              1796193457.096,
+              "649"
+            ]
+          },
+          {
+            "metric": {
+              "job": "api_gateway",
+              "status": "5xx"
+            },
+            "value": [
+              1796193457.096,
+              "5"
+            ]
+          },
+          {
+            "metric": {
+              "job": "auth_service",
+              "status": "4xx"
+            },
+            "value": [
+              1796193457.096,
+              "3"
+            ]
+          },
+          {
+            "metric": {
+              "job": "api_gateway",
+              "status": "4xx"
+            },
+            "value": [
+              1796193457.096,
+              "5"
+            ]
+          },
+          {
+            "metric": {
+              "job": "file_service",
+              "status": "4xx"
+            },
+            "value": [
+              1796193457.096,
+              "2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "before_snapshot": {
+    "label": "stage6_500_before",
+    "timestamp": "2026-12-02T12:06:40+0530",
+    "docker": [
+      {
+        "BlockIO": "0B / 2.32MB",
+        "CPUPerc": "0.11%",
+        "Container": "bce83117bb4679ee86bbebe99e746d3a3b10dd9578a8c5089c7268bebbbd3677",
+        "ID": "bce83117bb46",
+        "MemPerc": "0.77%",
+        "MemUsage": "60.08MiB / 7.602GiB",
+        "Name": "chat_file_service",
+        "NetIO": "4.04MB / 4.62MB",
+        "PIDs": "7",
+        "status": "Up 20 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 340kB",
+        "CPUPerc": "0.10%",
+        "Container": "01bb929e8a79c301c1812e41de799bfbeba37b72865ec3c86345b27f7eb1652e",
+        "ID": "01bb929e8a79",
+        "MemPerc": "1.11%",
+        "MemUsage": "86.48MiB / 7.602GiB",
+        "Name": "chat_api_gateway",
+        "NetIO": "17MB / 19.2MB",
+        "PIDs": "6",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 340kB",
+        "CPUPerc": "0.11%",
+        "Container": "c26ed2a9124ef49a02519a816edf92ca218c21d0c31dbd98d9bbaf19a3f62ea9",
+        "ID": "c26ed2a9124e",
+        "MemPerc": "1.00%",
+        "MemUsage": "78.15MiB / 7.602GiB",
+        "Name": "chat_auth_service",
+        "NetIO": "210kB / 2.47MB",
+        "PIDs": "6",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 344kB",
+        "CPUPerc": "0.15%",
+        "Container": "9209b0ef66b6ecbef870cbefa93f39bb0ac5c976aea39907def013d9e665917e",
+        "ID": "9209b0ef66b6",
+        "MemPerc": "1.28%",
+        "MemUsage": "99.3MiB / 7.602GiB",
+        "Name": "chat_chat_service",
+        "NetIO": "6.12MB / 10.7MB",
+        "PIDs": "89",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 360kB",
+        "CPUPerc": "0.15%",
+        "Container": "f073d7b2573fd7d8137254e79e8c542a5ff2dfa69ca87b601ebffd396774b772",
+        "ID": "f073d7b2573f",
+        "MemPerc": "0.43%",
+        "MemUsage": "33.3MiB / 7.602GiB",
+        "Name": "chat_notification_service",
+        "NetIO": "1.27MB / 1.29MB",
+        "PIDs": "2",
+        "status": "Up 43 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "373kB / 344MB",
+        "CPUPerc": "1.22%",
+        "Container": "df24f77d80f58bff40124666180ba0d1ee4e361ac40657e3de02fb6aeb8e802f",
+        "ID": "df24f77d80f5",
+        "MemPerc": "3.60%",
+        "MemUsage": "280.2MiB / 7.602GiB",
+        "Name": "chat_grafana",
+        "NetIO": "101MB / 3.38MB",
+        "PIDs": "188",
+        "status": "Up 43 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "1.01MB / 14.7MB",
+        "CPUPerc": "0.91%",
+        "Container": "a486269a45b0d9cc721e48c111af7f675c2fe0dbaefa6de8ee7b1f1c67ac5658",
+        "ID": "a486269a45b0",
+        "MemPerc": "5.38%",
+        "MemUsage": "418.8MiB / 7.602GiB",
+        "Name": "chat_kafka",
+        "NetIO": "1.4MB / 1.39MB",
+        "PIDs": "89",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "2.9MB / 1.29MB",
+        "CPUPerc": "0.36%",
+        "Container": "270c07383e6e16c4851a48316e867807800eb198a59608ac59e1204db23e9882",
+        "ID": "270c07383e6e",
+        "MemPerc": "0.61%",
+        "MemUsage": "47.8MiB / 7.602GiB",
+        "Name": "chat_prometheus",
+        "NetIO": "8.33MB / 626kB",
+        "PIDs": "18",
+        "status": "Up 43 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "1.07MB / 1.11MB",
+        "CPUPerc": "0.01%",
+        "Container": "e58032f8baabc9f0baf1d9d523230775b2ab857e290019006a3d0b2dbc24ea81",
+        "ID": "e58032f8baab",
+        "MemPerc": "0.33%",
+        "MemUsage": "25.72MiB / 7.602GiB",
+        "Name": "chat_postgres",
+        "NetIO": "24.9kB / 18kB",
+        "PIDs": "8",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "1.29MB / 8.19kB",
+        "CPUPerc": "0.36%",
+        "Container": "9495f410d3888b7450fa953fab1955dccbf025a59d464bea873d1e8fafab078b",
+        "ID": "9495f410d388",
+        "MemPerc": "0.07%",
+        "MemUsage": "5.723MiB / 7.602GiB",
+        "Name": "chat_redis",
+        "NetIO": "276kB / 170kB",
+        "PIDs": "6",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "446kB / 1.86MB",
+        "CPUPerc": "0.15%",
+        "Container": "55090cea6d8c1f280620bbb87a9d4549221f227b610dda2d629ce669ba2b40d7",
+        "ID": "55090cea6d8c",
+        "MemPerc": "1.39%",
+        "MemUsage": "108.3MiB / 7.602GiB",
+        "Name": "chat_zookeeper",
+        "NetIO": "134kB / 101kB",
+        "PIDs": "82",
+        "status": "Up 43 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "6.09MB / 19.4MB",
+        "CPUPerc": "0.35%",
+        "Container": "9509e1bd6765ab3b1e20e49de41bed59d0df82e843a8a25e79adbfd15b15b707",
+        "ID": "9509e1bd6765",
+        "MemPerc": "2.31%",
+        "MemUsage": "179.5MiB / 7.602GiB",
+        "Name": "chat_mongo",
+        "NetIO": "4.39MB / 2.59MB",
+        "PIDs": "51",
+        "status": "Up 43 minutes (healthy)",
+        "restart_count": 0
+      }
+    ],
+    "redis": {
+      "used_memory_human": "1.45M",
+      "used_memory_bytes": 1521648,
+      "used_memory_peak_human": "3.73M",
+      "connected_clients": 101,
+      "total_commands_processed": 1767,
+      "instantaneous_ops_per_sec": 1,
+      "keyspace_hits": 1365,
+      "keyspace_misses": 0,
+      "db0": "keys=255,expires=0,avg_ttl=0,subexpiry=0",
+      "dbsize": "255",
+      "presence_key_count": 255,
+      "presence_online_count": 2,
+      "otp_key_count": 0
+    },
+    "kafka": {
+      "consumer_group": [
+        {
+          "group": "notification_group",
+          "topic": "otp_requested",
+          "partition": "0",
+          "current_offset": "2",
+          "log_end_offset": "2",
+          "lag": "0"
+        }
+      ],
+      "topics_describe": "Topic: otp_requested\tTopicId: K9pz6BjNR0q0T9kSCh10IA\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: otp_requested\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\nTopic: __consumer_offsets\tTopicId: CZH2-SnqSe2-pYX7uX4YyA\tPartitionCount: 50\tReplicationFactor: 1\tConfigs: compression.type=producer,cleanup.policy=compact,segment.bytes=104857600\n\tTopic: __consumer_offsets\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 1\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 2\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 3\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 4\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 5\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 6\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 7\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 8\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 9\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 10\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 11\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 12\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 13\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 14\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 15\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 16\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 17\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 18\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 19\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 20\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 21\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 22\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 23\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 24\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 25\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 26\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 27\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 28\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 29\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 30\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 31\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 32\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 33\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 34\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 35\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 36\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 37\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 38\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 39\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 40\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 41\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 42\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 43\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 44\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 45\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 46\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 47\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 48\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 49\tLeader: 1\tReplicas: 1\tIsr: 1\nTopic: message_sent\tTopicId: NnmkyfS7TdGOiUSGZg6-Vw\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: message_sent\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1"
+    },
+    "postgres": {
+      "connections_by_state": {
+        "active": 1,
+        "idle": 2
+      },
+      "total_users": 506
+    },
+    "mongo": {
+      "connections": {
+        "current": 26,
+        "available": 838834,
+        "totalCreated": 1359,
+        "active": 2,
+        "threaded": 26,
+        "exhaustIsMaster": 0,
+        "exhaustHello": 1,
+        "awaitingTopologyChanges": 1
+      },
+      "opcounters": {
+        "insert": {
+          "high": 0,
+          "low": 10924,
+          "unsigned": false
+        },
+        "query": {
+          "high": 0,
+          "low": 67,
+          "unsigned": false
+        },
+        "update": {
+          "high": 0,
+          "low": 498,
+          "unsigned": false
+        },
+        "delete": {
+          "high": 0,
+          "low": 0,
+          "unsigned": false
+        },
+        "getmore": {
+          "high": 0,
+          "low": 29,
+          "unsigned": false
+        },
+        "command": {
+          "high": 0,
+          "low": 3553,
+          "unsigned": false
+        }
+      },
+      "mem": {
+        "bits": 64,
+        "resident": 140,
+        "virtual": 2581,
+        "supported": true
+      },
+      "messages_count": 10925
+    },
+    "prometheus": {
+      "up": [
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "file_service:8003",
+            "job": "file_service"
+          },
+          "value": [
+            1796193408.915,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "chat_service:8002",
+            "job": "chat_service"
+          },
+          "value": [
+            1796193408.915,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "auth_service:8001",
+            "job": "auth_service"
+          },
+          "value": [
+            1796193408.915,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "api_gateway:8000",
+            "job": "api_gateway"
+          },
+          "value": [
+            1796193408.915,
+            "1"
+          ]
+        }
+      ],
+      "rss_bytes": [
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "file_service:8003",
+            "job": "file_service"
+          },
+          "value": [
+            1796193408.919,
+            "85499904"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "chat_service:8002",
+            "job": "chat_service"
+          },
+          "value": [
+            1796193408.919,
+            "120139776"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "auth_service:8001",
+            "job": "auth_service"
+          },
+          "value": [
+            1796193408.919,
+            "106586112"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "api_gateway:8000",
+            "job": "api_gateway"
+          },
+          "value": [
+            1796193408.919,
+            "105332736"
+          ]
+        }
+      ],
+      "cpu_rate_1m": [
+        {
+          "metric": {
+            "instance": "file_service:8003",
+            "job": "file_service"
+          },
+          "value": [
+            1796193408.921,
+            "0.0015555901242249792"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "chat_service:8002",
+            "job": "chat_service"
+          },
+          "value": [
+            1796193408.921,
+            "0.07489221743188589"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "auth_service:8001",
+            "job": "auth_service"
+          },
+          "value": [
+            1796193408.921,
+            "0.0011111358030178606"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "api_gateway:8000",
+            "job": "api_gateway"
+          },
+          "value": [
+            1796193408.921,
+            "0.045779812436108284"
+          ]
+        }
+      ],
+      "http_requests_total": [
+        {
+          "metric": {
+            "job": "file_service",
+            "status": "2xx"
+          },
+          "value": [
+            1796193408.925,
+            "203"
+          ]
+        },
+        {
+          "metric": {
+            "job": "chat_service",
+            "status": "2xx"
+          },
+          "value": [
+            1796193408.925,
+            "611"
+          ]
+        },
+        {
+          "metric": {
+            "job": "auth_service",
+            "status": "2xx"
+          },
+          "value": [
+            1796193408.925,
+            "456"
+          ]
+        },
+        {
+          "metric": {
+            "job": "api_gateway",
+            "status": "2xx"
+          },
+          "value": [
+            1796193408.925,
+            "637"
+          ]
+        },
+        {
+          "metric": {
+            "job": "api_gateway",
+            "status": "5xx"
+          },
+          "value": [
+            1796193408.925,
+            "5"
+          ]
+        },
+        {
+          "metric": {
+            "job": "auth_service",
+            "status": "4xx"
+          },
+          "value": [
+            1796193408.925,
+            "3"
+          ]
+        },
+        {
+          "metric": {
+            "job": "api_gateway",
+            "status": "4xx"
+          },
+          "value": [
+            1796193408.925,
+            "5"
+          ]
+        },
+        {
+          "metric": {
+            "job": "file_service",
+            "status": "4xx"
+          },
+          "value": [
+            1796193408.925,
+            "2"
+          ]
+        }
+      ]
+    }
+  },
+  "after_snapshot": {
+    "label": "stage6_500_after",
+    "timestamp": "2026-12-02T12:07:49+0530",
+    "docker": [
+      {
+        "BlockIO": "0B / 2.32MB",
+        "CPUPerc": "6.09%",
+        "Container": "bce83117bb4679ee86bbebe99e746d3a3b10dd9578a8c5089c7268bebbbd3677",
+        "ID": "bce83117bb46",
+        "MemPerc": "0.77%",
+        "MemUsage": "60.11MiB / 7.602GiB",
+        "Name": "chat_file_service",
+        "NetIO": "4.04MB / 4.67MB",
+        "PIDs": "7",
+        "status": "Up 21 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 340kB",
+        "CPUPerc": "0.32%",
+        "Container": "01bb929e8a79c301c1812e41de799bfbeba37b72865ec3c86345b27f7eb1652e",
+        "ID": "01bb929e8a79",
+        "MemPerc": "1.54%",
+        "MemUsage": "120.1MiB / 7.602GiB",
+        "Name": "chat_api_gateway",
+        "NetIO": "23.5MB / 25.8MB",
+        "PIDs": "6",
+        "status": "Up 44 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 340kB",
+        "CPUPerc": "0.09%",
+        "Container": "c26ed2a9124ef49a02519a816edf92ca218c21d0c31dbd98d9bbaf19a3f62ea9",
+        "ID": "c26ed2a9124e",
+        "MemPerc": "1.00%",
+        "MemUsage": "78.15MiB / 7.602GiB",
+        "Name": "chat_auth_service",
+        "NetIO": "214kB / 2.54MB",
+        "PIDs": "6",
+        "status": "Up 44 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 344kB",
+        "CPUPerc": "0.13%",
+        "Container": "9209b0ef66b6ecbef870cbefa93f39bb0ac5c976aea39907def013d9e665917e",
+        "ID": "9209b0ef66b6",
+        "MemPerc": "1.51%",
+        "MemUsage": "117.9MiB / 7.602GiB",
+        "Name": "chat_chat_service",
+        "NetIO": "11MB / 18.6MB",
+        "PIDs": "89",
+        "status": "Up 44 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "0B / 360kB",
+        "CPUPerc": "0.21%",
+        "Container": "f073d7b2573fd7d8137254e79e8c542a5ff2dfa69ca87b601ebffd396774b772",
+        "ID": "f073d7b2573f",
+        "MemPerc": "0.43%",
+        "MemUsage": "33.29MiB / 7.602GiB",
+        "Name": "chat_notification_service",
+        "NetIO": "1.3MB / 1.32MB",
+        "PIDs": "2",
+        "status": "Up 44 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "373kB / 344MB",
+        "CPUPerc": "0.98%",
+        "Container": "df24f77d80f58bff40124666180ba0d1ee4e361ac40657e3de02fb6aeb8e802f",
+        "ID": "df24f77d80f5",
+        "MemPerc": "3.68%",
+        "MemUsage": "286.2MiB / 7.602GiB",
+        "Name": "chat_grafana",
+        "NetIO": "101MB / 3.38MB",
+        "PIDs": "188",
+        "status": "Up 45 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "1.01MB / 15.2MB",
+        "CPUPerc": "0.66%",
+        "Container": "a486269a45b0d9cc721e48c111af7f675c2fe0dbaefa6de8ee7b1f1c67ac5658",
+        "ID": "a486269a45b0",
+        "MemPerc": "5.38%",
+        "MemUsage": "419MiB / 7.602GiB",
+        "Name": "chat_kafka",
+        "NetIO": "1.43MB / 1.42MB",
+        "PIDs": "89",
+        "status": "Up 45 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "2.9MB / 1.34MB",
+        "CPUPerc": "0.50%",
+        "Container": "270c07383e6e16c4851a48316e867807800eb198a59608ac59e1204db23e9882",
+        "ID": "270c07383e6e",
+        "MemPerc": "0.61%",
+        "MemUsage": "47.51MiB / 7.602GiB",
+        "Name": "chat_prometheus",
+        "NetIO": "8.58MB / 647kB",
+        "PIDs": "19",
+        "status": "Up 45 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "1.07MB / 1.11MB",
+        "CPUPerc": "2.37%",
+        "Container": "e58032f8baabc9f0baf1d9d523230775b2ab857e290019006a3d0b2dbc24ea81",
+        "ID": "e58032f8baab",
+        "MemPerc": "0.33%",
+        "MemUsage": "25.74MiB / 7.602GiB",
+        "Name": "chat_postgres",
+        "NetIO": "24.9kB / 18kB",
+        "PIDs": "8",
+        "status": "Up 45 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "1.29MB / 8.19kB",
+        "CPUPerc": "0.32%",
+        "Container": "9495f410d3888b7450fa953fab1955dccbf025a59d464bea873d1e8fafab078b",
+        "ID": "9495f410d388",
+        "MemPerc": "0.08%",
+        "MemUsage": "6.09MiB / 7.602GiB",
+        "Name": "chat_redis",
+        "NetIO": "440kB / 252kB",
+        "PIDs": "6",
+        "status": "Up 45 minutes (healthy)",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "446kB / 1.88MB",
+        "CPUPerc": "0.10%",
+        "Container": "55090cea6d8c1f280620bbb87a9d4549221f227b610dda2d629ce669ba2b40d7",
+        "ID": "55090cea6d8c",
+        "MemPerc": "1.39%",
+        "MemUsage": "108.4MiB / 7.602GiB",
+        "Name": "chat_zookeeper",
+        "NetIO": "136kB / 103kB",
+        "PIDs": "82",
+        "status": "Up 45 minutes",
+        "restart_count": 0
+      },
+      {
+        "BlockIO": "6.09MB / 24.2MB",
+        "CPUPerc": "0.32%",
+        "Container": "9509e1bd6765ab3b1e20e49de41bed59d0df82e843a8a25e79adbfd15b15b707",
+        "ID": "9509e1bd6765",
+        "MemPerc": "2.41%",
+        "MemUsage": "187.6MiB / 7.602GiB",
+        "Name": "chat_mongo",
+        "NetIO": "8.69MB / 4.19MB",
+        "PIDs": "55",
+        "status": "Up 45 minutes (healthy)",
+        "restart_count": 0
+      }
+    ],
+    "redis": {
+      "used_memory_human": "1.47M",
+      "used_memory_bytes": 1544112,
+      "used_memory_peak_human": "3.73M",
+      "connected_clients": 102,
+      "total_commands_processed": 2756,
+      "instantaneous_ops_per_sec": 1,
+      "keyspace_hits": 2126,
+      "keyspace_misses": 0,
+      "db0": "keys=505,expires=0,avg_ttl=0,subexpiry=0",
+      "dbsize": "505",
+      "presence_key_count": 505,
+      "presence_online_count": 40,
+      "otp_key_count": 0
+    },
+    "kafka": {
+      "consumer_group": [
+        {
+          "group": "notification_group",
+          "topic": "otp_requested",
+          "partition": "0",
+          "current_offset": "2",
+          "log_end_offset": "2",
+          "lag": "0"
+        }
+      ],
+      "topics_describe": "Topic: otp_requested\tTopicId: K9pz6BjNR0q0T9kSCh10IA\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: otp_requested\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\nTopic: __consumer_offsets\tTopicId: CZH2-SnqSe2-pYX7uX4YyA\tPartitionCount: 50\tReplicationFactor: 1\tConfigs: compression.type=producer,cleanup.policy=compact,segment.bytes=104857600\n\tTopic: __consumer_offsets\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 1\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 2\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 3\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 4\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 5\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 6\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 7\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 8\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 9\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 10\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 11\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 12\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 13\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 14\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 15\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 16\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 17\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 18\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 19\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 20\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 21\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 22\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 23\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 24\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 25\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 26\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 27\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 28\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 29\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 30\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 31\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 32\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 33\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 34\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 35\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 36\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 37\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 38\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 39\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 40\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 41\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 42\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 43\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 44\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 45\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 46\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 47\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 48\tLeader: 1\tReplicas: 1\tIsr: 1\n\tTopic: __consumer_offsets\tPartition: 49\tLeader: 1\tReplicas: 1\tIsr: 1\nTopic: message_sent\tTopicId: NnmkyfS7TdGOiUSGZg6-Vw\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: \n\tTopic: message_sent\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1"
+    },
+    "postgres": {
+      "connections_by_state": {
+        "active": 1,
+        "idle": 2
+      },
+      "total_users": 506
+    },
+    "mongo": {
+      "connections": {
+        "current": 30,
+        "available": 838830,
+        "totalCreated": 1403,
+        "active": 2,
+        "threaded": 30,
+        "exhaustIsMaster": 0,
+        "exhaustHello": 1,
+        "awaitingTopologyChanges": 1
+      },
+      "opcounters": {
+        "insert": {
+          "high": 0,
+          "low": 22374,
+          "unsigned": false
+        },
+        "query": {
+          "high": 0,
+          "low": 73,
+          "unsigned": false
+        },
+        "update": {
+          "high": 0,
+          "low": 609,
+          "unsigned": false
+        },
+        "delete": {
+          "high": 0,
+          "low": 0,
+          "unsigned": false
+        },
+        "getmore": {
+          "high": 0,
+          "low": 34,
+          "unsigned": false
+        },
+        "command": {
+          "high": 0,
+          "low": 3663,
+          "unsigned": false
+        }
+      },
+      "mem": {
+        "bits": 64,
+        "resident": 148,
+        "virtual": 2585,
+        "supported": true
+      },
+      "messages_count": 22375
+    },
+    "prometheus": {
+      "up": [
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "file_service:8003",
+            "job": "file_service"
+          },
+          "value": [
+            1796193477.044,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "chat_service:8002",
+            "job": "chat_service"
+          },
+          "value": [
+            1796193477.044,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "auth_service:8001",
+            "job": "auth_service"
+          },
+          "value": [
+            1796193477.044,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "api_gateway:8000",
+            "job": "api_gateway"
+          },
+          "value": [
+            1796193477.044,
+            "1"
+          ]
+        }
+      ],
+      "rss_bytes": [
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "file_service:8003",
+            "job": "file_service"
+          },
+          "value": [
+            1796193477.046,
+            "85499904"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "chat_service:8002",
+            "job": "chat_service"
+          },
+          "value": [
+            1796193477.046,
+            "138752000"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "auth_service:8001",
+            "job": "auth_service"
+          },
+          "value": [
+            1796193477.046,
+            "106586112"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "process_resident_memory_bytes",
+            "instance": "api_gateway:8000",
+            "job": "api_gateway"
+          },
+          "value": [
+            1796193477.046,
+            "139935744"
+          ]
+        }
+      ],
+      "cpu_rate_1m": [
+        {
+          "metric": {
+            "instance": "file_service:8003",
+            "job": "file_service"
+          },
+          "value": [
+            1796193477.048,
+            "0.0011111851901237921"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "chat_service:8002",
+            "job": "chat_service"
+          },
+          "value": [
+            1796193477.048,
+            "0.2293486232415494"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "auth_service:8001",
+            "job": "auth_service"
+          },
+          "value": [
+            1796193477.048,
+            "0.0013333925952264262"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "api_gateway:8000",
+            "job": "api_gateway"
+          },
+          "value": [
+            1796193477.048,
+            "0.10289803538092272"
+          ]
+        }
+      ],
+      "http_requests_total": [
+        {
+          "metric": {
+            "job": "file_service",
+            "status": "2xx"
+          },
+          "value": [
+            1796193477.05,
+            "213"
+          ]
+        },
+        {
+          "metric": {
+            "job": "chat_service",
+            "status": "2xx"
+          },
+          "value": [
+            1796193477.05,
+            "623"
+          ]
+        },
+        {
+          "metric": {
+            "job": "auth_service",
+            "status": "2xx"
+          },
+          "value": [
+            1796193477.05,
+            "466"
+          ]
+        },
+        {
+          "metric": {
+            "job": "api_gateway",
+            "status": "2xx"
+          },
+          "value": [
+            1796193477.05,
+            "658"
+          ]
+        },
+        {
+          "metric": {
+            "job": "api_gateway",
+            "status": "5xx"
+          },
+          "value": [
+            1796193477.05,
+            "5"
+          ]
+        },
+        {
+          "metric": {
+            "job": "auth_service",
+            "status": "4xx"
+          },
+          "value": [
+            1796193477.05,
+            "3"
+          ]
+        },
+        {
+          "metric": {
+            "job": "api_gateway",
+            "status": "4xx"
+          },
+          "value": [
+            1796193477.05,
+            "5"
+          ]
+        },
+        {
+          "metric": {
+            "job": "file_service",
+            "status": "4xx"
+          },
+          "value": [
+            1796193477.05,
+            "2"
+          ]
+        }
+      ]
+    }
+  }
+}
